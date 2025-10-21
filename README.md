@@ -303,10 +303,10 @@ Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más det
 
 **Botón Creativo** - Agencia de Diseño y Marketing Digital
 
-- 🌐 **Web**: [Tu sitio web]
-- 📧 **Email**: [Tu email de contacto]
-- 📱 **Instagram**: [@botoncreativo]
-- 💼 **LinkedIn**: [Tu LinkedIn]
+- 🌐 **Web**: https://botoncreativo.onrender.com/
+- 📧 **Email**: boton.creativo.ar@gmail.com
+- 📱 **Instagram**: https://www.instagram.com/boton.creativo.ar?igsh=c3NhZXV0OHMwNW81
+- 💼 **LinkedIn**: https://www.linkedin.com/in/maxi-meza
 
 ---
 
